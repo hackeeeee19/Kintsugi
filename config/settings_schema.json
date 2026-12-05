@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Theme settings",
+    "settings": [
+      {"type":"image_picker","id":"logo","label":"Logo"},
+      {"type":"text","id":"whatsapp_number","label":"WhatsApp number","default":"919667461993"}
+    ]
+  }
+]
+
