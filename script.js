@@ -25,7 +25,7 @@ const CATEGORIES = [
 /* ===== END CONFIGURATION ===== */
 
 const $ = s => document.querySelector(s);
-const inr = n => "\u20B9" + n.toLocaleString("en-IN");
+const inr = n => typeof n === "number" ? "\u20B9" + n.toLocaleString("en-IN") : String(n);
 const waOK = /^\d{8,15}$/.test(CONFIG.WHATSAPP_NUMBER);
 const waURL = msg => "https://wa.me/" + CONFIG.WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
