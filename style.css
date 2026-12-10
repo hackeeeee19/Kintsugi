@@ -15,6 +15,11 @@
   box-sizing: border-box;
 }
 
+/* Anything marked hidden stays hidden, whatever its other styles. */
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 70px;
@@ -691,6 +696,13 @@ dialog.drawer[open] {
   font-size: 1.5rem;
 }
 
+/* Product popup: Close sits on its own line so it doesn't squeeze the content beside it */
+#dlg > .close {
+  float: none;
+  display: block;
+  margin: 0 0 .75rem auto;
+}
+
 .drawer-head .close {
   float: none;
   margin: 0;
@@ -974,7 +986,7 @@ dialog.drawer[open] {
 .sw-grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: .5rem;
+  gap: .75rem .6rem;
 }
 
 .sw-opt {

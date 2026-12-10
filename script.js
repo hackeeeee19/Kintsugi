@@ -204,7 +204,7 @@ function renderBag(){
     bd.append(q);
     const rm=el("button","link small","Remove");rm.type="button";rm.setAttribute("aria-label","Remove "+p.name+" from bag");rm.onclick=()=>removeLine(k);
     sd.append(el("span","",lineTotal(l)===null?"":inr(lineTotal(l))),rm);li.append(th,bd,sd);ul.append(li)});
-  body.append(ul);$("#cartN").textContent=n;$("#cartSub").textContent=money(subtotal())}
+  body.append(ul);$("#cartN").textContent=n+" item"+(n===1?"":"s");$("#cartSub").textContent=money(subtotal())}
 function buildMsg(){
   const L=["Hello "+CONFIG.BRAND_NAME+"! I'd like to enquire about placing an order.","","*My Order*",""];
   cart.forEach((l,i)=>{const p=prod(l.pid);L.push((i+1)+". Product: "+p.name);
